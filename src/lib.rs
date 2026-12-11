@@ -27,4 +27,5 @@
 
 pub mod cache;
 pub mod error;
+pub mod list_scripts;
 pub mod topics;
