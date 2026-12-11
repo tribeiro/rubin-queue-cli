@@ -26,3 +26,4 @@
 //! or a [`error::CliError`]; the binary only parses arguments and prints.
 
 pub mod error;
+pub mod topics;
