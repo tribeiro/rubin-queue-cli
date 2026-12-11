@@ -1436,6 +1436,7 @@ version = "0.1.0"
 dependencies = [
  "apache-avro",
  "chrono",
+ "clap",
  "dirs",
  "humantime",
  "log",
@@ -1444,6 +1445,7 @@ dependencies = [
  "serde_json",
  "simple_logger",
  "thiserror",
+ "tokio",
  "ts_xml_define",
  "yaml_serde",
 ]
