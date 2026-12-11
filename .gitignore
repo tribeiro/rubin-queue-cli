@@ -1,1 +1,7 @@
 /target
+.pre-commit-config.yaml
+.LICENSE.txt
+.flake8
+.isort.cfg
+.mypy.ini
+towncrier.toml
