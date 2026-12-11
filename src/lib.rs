@@ -25,5 +25,6 @@
 //! Each CLI action lives in its own module and returns a serializable result
 //! or a [`error::CliError`]; the binary only parses arguments and prints.
 
+pub mod cache;
 pub mod error;
 pub mod topics;
