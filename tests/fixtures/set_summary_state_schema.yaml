@@ -1,0 +1,32 @@
+$id: https://github.com/lsst-ts/ts_standardscripts/SetSummaryState.yaml
+$schema: http://json-schema.org/draft-07/schema#
+additionalProperties: false
+description: Configuration for SetSummaryState
+properties:
+  data:
+    description: List of (CSC_name[:index], state_name [, override_to_apply]); the
+      default index is 0; the default override_to_apply is "" If the index is '*',
+      the script will discover all running instances.
+    items:
+      items:
+        type: string
+      maxItems: 3
+      minItems: 2
+      type: array
+    minItems: 1
+    type: array
+  mute_alarms:
+    default: true
+    description: If true, temporarily mute watcher alarms for components being sent
+      to Offline.
+    type: boolean
+  mute_duration:
+    default: 30.0
+    description: Duration in minutes to mute the alarms. Default is 30.0 minutes.
+    minimum: 0
+    type: number
+required:
+- data
+title: SetSummaryState v1
+type: object
+
